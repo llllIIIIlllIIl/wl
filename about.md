@@ -4,6 +4,7 @@ title: about
 permalink: /about/
 ---
 
+fuck you if you work in the music industry, don't even email me
 
 ## contact
 
